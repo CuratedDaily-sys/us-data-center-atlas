@@ -26,13 +26,19 @@ svg text{fill:#141414}
 #find{width:min(205px,100%)}
 input,button,select,#find{color-scheme:light;accent-color:#222;border-color:#bbb}
 footer{border-top:3px double #222}
+@media(min-width:761px){
+ .lead{align-items:start}
+ .lead>div{padding-top:10px}
+ .lead img{position:relative;top:clamp(26px,2.8vw,42px)}
+ .lead+.row{max-width:calc(100% - clamp(180px,19.5vw,275px) - 4vw)}
+}
 @media(max-width:760px){
  header{display:block;text-align:center;padding:13px 0 10px}
  header small{display:none}
  nav{text-align:center;gap:0}
  nav a{font-size:12px;padding:8px 0}
  .lead{display:block;margin:19px 0}
- .lead img{width:30%;max-width:140px;float:right;margin:0 0 8px 14px}
+ .lead img{width:30%;max-width:140px;float:right;margin:12px 0 8px 14px}
  .lead h1{font-size:clamp(29px,6vw,37px);text-wrap:wrap}
  .lead p{font-size:17px;clear:both}
 }
